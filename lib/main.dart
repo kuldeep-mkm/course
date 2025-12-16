@@ -1,0 +1,27 @@
+import 'package:flutter/material.dart';
+import 'package:get/get.dart';
+import 'package:firebase_core/firebase_core.dart';
+import 'app_bindings.dart';
+import 'routes/app_pages.dart';
+
+
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await Firebase.initializeApp();
+  runApp(MyApp());
+}
+
+
+class MyApp extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return GetMaterialApp(
+      title: 'Course App',
+      debugShowCheckedModeBanner: false,
+      initialBinding: AppBindings(),
+      initialRoute: Routes.SPLASH,
+      getPages: AppPages.pages,
+      theme: ThemeData(primarySwatch: Colors.indigo),
+    );
+  }
+}

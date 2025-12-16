@@ -1,0 +1,6 @@
+{
+  "courses": [
+    {"title": "Intro to Algebra", "description": "Basic algebra concepts", "contentType": "video", "contentUrl": "https://www.youtube.com/watch?v=SomeVideoId"},
+    {"title": "Intro to Calculus", "description": "Limits and derivatives", "contentType": "pdf", "contentUrl": "https://www.example.com/calculus.pdf"}
+  ]
+}
